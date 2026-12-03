@@ -1,0 +1,84 @@
+Please enter desired length of each string: 10
+
+Enter # strings to insert into the maps: 10000
+class bstmap.ULLMap: 0.31 sec
+class bstmap.BSTMap: 0.01 sec
+Java's Built-in TreeMap: 0.01 sec
+Java's Built-in HashMap: 0.00 sec
+Would you like to try more timed-tests? (y/n)y
+
+Enter # strings to insert into the maps: 50000
+--Stack Overflow -- couldn't add 50000 strings of length 10.
+class bstmap.BSTMap: 0.02 sec
+Java's Built-in TreeMap: 0.02 sec
+Java's Built-in HashMap: 0.01 sec
+Would you like to try more timed-tests? (y/n)y
+
+Enter # strings to insert into the maps: 100000
+--Stack Overflow -- couldn't add 100000 strings of length 10.
+class bstmap.BSTMap: 0.04 sec
+Java's Built-in TreeMap: 0.04 sec
+Java's Built-in HashMap: 0.02 sec
+Would you like to try more timed-tests? (y/n)y
+
+Enter # strings to insert into the maps: 10000000
+--Stack Overflow -- couldn't add 10000000 strings of length 10.
+class bstmap.BSTMap: 16.47 sec
+Java's Built-in TreeMap: 13.09 sec
+Java's Built-in HashMap: 3.49 sec
+Would you like to try more timed-tests? (y/n)y
+
+Enter # strings to insert into the maps: 1000000000
+--Stack Overflow -- couldn't add 1000000000 strings of length 10.
+Exception in thread "main" java.lang.OutOfMemoryError: Java heap space
+	at java.base/java.lang.StringUTF16.compress(StringUTF16.java:161)
+	at java.base/java.lang.String.<init>(String.java:4501)
+	at java.base/java.lang.String.<init>(String.java:275)
+	at bstmap.StringUtils.randomString(StringUtils.java:27)
+	at bstmap.InsertRandomSpeedTest.insertRandom(InsertRandomSpeedTest.java:49)
+	at bstmap.InsertRandomSpeedTest.timeRandomMap61B(InsertRandomSpeedTest.java:86)
+	at bstmap.InsertRandomSpeedTest.main(InsertRandomSpeedTest.java:33)
+
+Process finished with exit code 1
+
+Enter # strings to insert into the maps: 1000000
+--Stack Overflow -- couldn't add 1000000 strings of length 10.
+class bstmap.BSTMap: 3.42 sec
+Java's Built-in TreeMap: 0.68 sec
+Java's Built-in HashMap: 0.25 sec
+Would you like to try more timed-tests? (y/n)y
+
+Enter # strings to insert into the maps: 10000000
+--Stack Overflow -- couldn't add 10000000 strings of length 10.
+class bstmap.BSTMap: 16.26 sec
+Java's Built-in TreeMap: 12.87 sec
+Java's Built-in HashMap: 3.31 sec
+
+
+In order:
+Enter # strings to insert into the maps: 100000
+--Stack Overflow -- couldn't add 100000 strings.
+--Stack Overflow -- couldn't add 100000 strings.
+Java's Built-in TreeMap: 0.05 sec
+Java's Built-in HashMap: 0.03 sec
+Would you like to try more timed-tests? (y/n): y
+
+Enter # strings to insert into the maps: 10000
+class bstmap.ULLMap: 0.39 sec
+class bstmap.BSTMap: 0.41 sec
+Java's Built-in TreeMap: 0.00 sec
+Java's Built-in HashMap: 0.00 sec
+Would you like to try more timed-tests? (y/n): y
+
+Enter # strings to insert into the maps: 100000
+--Stack Overflow -- couldn't add 100000 strings.
+--Stack Overflow -- couldn't add 100000 strings.
+Java's Built-in TreeMap: 0.02 sec
+Java's Built-in HashMap: 0.01 sec
+Would you like to try more timed-tests? (y/n): y
+
+Enter # strings to insert into the maps: 50000
+--Stack Overflow -- couldn't add 50000 strings.
+--Stack Overflow -- couldn't add 50000 strings.
+Java's Built-in TreeMap: 0.01 sec
+Java's Built-in HashMap: 0.01 sec
